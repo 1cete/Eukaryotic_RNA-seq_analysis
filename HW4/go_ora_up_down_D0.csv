@@ -1,0 +1,37 @@
+"Cluster","ID","Description","GeneRatio","BgRatio","pvalue","p.adjust","qvalue","geneID","Count"
+"Down","GO:0061061","muscle structure development","18/186","329/12270",2.57209039987688e-06,0.00336429424303895,0.00319209955942614,"pdlim5a/mef2cb/spega/kif5ba/ttn.2/hspd1/ttn.1/plecb/lmna/hsp90aa1.1/unc45b/pdlim3b/ldb3a/actn1/acta1b/ripor2/foxo1a/lmod3",18
+"Down","GO:0007519","skeletal muscle tissue development","10/186","114/12270",8.7554639621842e-06,0.00457910612431994,0.00434473372008145,"kif5ba/ttn.2/ttn.1/plecb/lmna/unc45b/ldb3a/acta1b/ripor2/lmod3",10
+"Down","GO:0007517","muscle organ development","12/186","170/12270",1.05025369823852e-05,0.00457910612431994,0.00434473372008145,"spega/kif5ba/ttn.2/ttn.1/plecb/lmna/hsp90aa1.1/unc45b/ldb3a/acta1b/ripor2/lmod3",12
+"Down","GO:0031033","myosin filament organization","4/186","11/12270",1.55255606175221e-05,0.00481894441538221,0.00457229636708162,"ttn.2/ttn.1/hsp90aa1.1/hspb9l",4
+"Down","GO:0060538","skeletal muscle organ development","10/186","124/12270",1.84210413432042e-05,0.00481894441538221,0.00457229636708162,"kif5ba/ttn.2/ttn.1/plecb/lmna/unc45b/ldb3a/acta1b/ripor2/lmod3",10
+"Down","GO:0030036","actin cytoskeleton organization","19/186","427/12270",2.59743032904829e-05,0.00566239811732528,0.00537257957534726,"pdlim5a/coro1ca/cnn1b/myh11a/rhoca/xirp2a/ttn.2/hspd1/ttn.1/plecb/enah/hsp90aa1.1/unc45b/pdlim3b/ldb3a/actn1/cap2/lmod3/hspb9l",19
+"Down","GO:0030029","actin filament-based process","19/186","441/12270",4.03719960552031e-05,0.0069705054289007,0.0066137340259729,"pdlim5a/coro1ca/cnn1b/myh11a/rhoca/xirp2a/ttn.2/hspd1/ttn.1/plecb/enah/hsp90aa1.1/unc45b/pdlim3b/ldb3a/actn1/cap2/lmod3/hspb9l",19
+"Down","GO:0006457","protein folding","10/186","138/12270",4.64859893717812e-05,0.0069705054289007,0.0066137340259729,"chchd4b/dnajb4/hspd1/dnajb11/hsp90aa1.1/unc45b/canx/hspb6/hspb9l/hspa4a",10
+"Down","GO:0060537","muscle tissue development","12/186","198/12270",4.79621933181241e-05,0.0069705054289007,0.0066137340259729,"mef2cb/kif5ba/ttn.2/ttn.1/plecb/lmna/unc45b/ldb3a/acta1b/ripor2/foxo1a/lmod3",12
+"Down","GO:0003015","heart process","10/186","146/12270",7.49657005918247e-05,0.00959384658817412,0.00910280470582431,"kcnh6a/myh11a/atp1a1a.1/sorbs2a/ttn.2/hspd1/lmna/crip1/kcnk1a/tmem65",10
+"Down","GO:0061337","cardiac conduction","4/186","16/12270",8.06821960779169e-05,0.00959384658817412,0.00910280470582431,"kcnh6a/hspd1/lmna/tmem65",4
+"Down","GO:0055001","muscle cell development","11/186","181/12270",9.70579842147476e-05,0.0105793202794075,0.0100378388937884,"mef2cb/ttn.2/hspd1/ttn.1/plecb/hsp90aa1.1/unc45b/actn1/acta1b/ripor2/lmod3",11
+"Down","GO:0140115","export across plasma membrane","4/186","18/12270",0.000132468700573021,0.0133283892576547,0.0126462022652301,"atp1b1a/atp1a1a.1/slc35g1/atp1b2a",4
+"Down","GO:0031032","actomyosin structure organization","9/186","130/12270",0.000158648992780877,0.0148223487540991,0.0140636964277184,"cnn1b/myh11a/ttn.2/hspd1/ttn.1/plecb/hsp90aa1.1/unc45b/lmod3",9
+"Down","GO:0042692","muscle cell differentiation","12/186","229/12270",0.00019163238985903,0.0167103443957074,0.0158550587820208,"mef2cb/ttn.2/hspd1/ttn.1/plecb/hsp90aa1.1/unc45b/actn1/acta1b/ripor2/foxo1a/lmod3",12
+"Down","GO:0006814","sodium ion transport","7/186","86/12270",0.00032178249945543,0.0247455988898622,0.023479044818242,"atp1b1a/slc6a9/atp1a1a.1/slc5a6a/slc13a5b/atp1b2a/hcn2b",7
+"Down","GO:0060047","heart contraction","9/186","144/12270",0.000341757211281623,0.0247455988898622,0.023479044818242,"kcnh6a/myh11a/atp1a1a.1/sorbs2a/ttn.2/hspd1/lmna/crip1/tmem65",9
+"Down","GO:0030239","myofibril assembly","7/186","87/12270",0.000345523703395899,0.0247455988898622,0.023479044818242,"ttn.2/hspd1/ttn.1/plecb/hsp90aa1.1/unc45b/lmod3",7
+"Down","GO:0003008","system process","17/186","438/12270",0.000359454418124909,0.0247455988898622,0.023479044818242,"kcnh6a/myh11a/slc6a9/atp1a1a.1/sorbs2a/ttn.2/hspd1/lmna/crip1/ocrl/synm/kcnk1a/ripor2/tmem65/sulf2b/lmod3/or80a5",17
+"Down","GO:0051146","striated muscle cell differentiation","10/186","182/12270",0.000452907512425013,0.0271604846832375,0.0257703295038926,"mef2cb/ttn.2/hspd1/ttn.1/plecb/hsp90aa1.1/unc45b/acta1b/ripor2/lmod3",10
+"Down","GO:0008016","regulation of heart contraction","6/186","66/12270",0.000478279932375628,0.0271604846832375,0.0257703295038926,"kcnh6a/atp1a1a.1/sorbs2a/hspd1/lmna/tmem65",6
+"Down","GO:0045103","intermediate filament-based process","4/186","25/12270",0.000504029989495256,0.0271604846832375,0.0257703295038926,"plecb/synm/eppk1/krt18a.1",4
+"Down","GO:0045104","intermediate filament cytoskeleton organization","4/186","25/12270",0.000504029989495256,0.0271604846832375,0.0257703295038926,"plecb/synm/eppk1/krt18a.1",4
+"Down","GO:0010927","cellular component assembly involved in morphogenesis","7/186","93/12270",0.000519122413670441,0.0271604846832375,0.0257703295038926,"ttn.2/hspd1/ttn.1/plecb/hsp90aa1.1/unc45b/lmod3",7
+"Down","GO:0055002","striated muscle cell development","7/186","93/12270",0.000519122413670441,0.0271604846832375,0.0257703295038926,"ttn.2/hspd1/ttn.1/plecb/hsp90aa1.1/unc45b/lmod3",7
+"Down","GO:0019755","one-carbon compound transport","3/186","12/12270",0.000681776254239863,0.0318486907337764,0.0302185790883007,"slc4a2a/aqp8a.2/aqp8a.1",3
+"Down","GO:0030007","intracellular potassium ion homeostasis","3/186","12/12270",0.000681776254239863,0.0318486907337764,0.0302185790883007,"atp1b1a/atp1a1a.1/atp1b2a",3
+"Down","GO:0036376","sodium ion export across plasma membrane","3/186","12/12270",0.000681776254239863,0.0318486907337764,0.0302185790883007,"atp1b1a/atp1a1a.1/atp1b2a",3
+"Down","GO:1903522","regulation of blood circulation","6/186","73/12270",0.000821099773009479,0.0370344311412551,0.0351388977269755,"kcnh6a/atp1a1a.1/sorbs2a/hspd1/lmna/tmem65",6
+"Down","GO:0006883","intracellular sodium ion homeostasis","3/186","13/12270",0.000876454896472643,0.0382134334862072,0.0362575551909209,"atp1b1a/atp1a1a.1/atp1b2a",3
+"Down","GO:0003013","circulatory system process","10/186","199/12270",0.000906547296574942,0.0382504472232266,0.0362926744537133,"kcnh6a/myh11a/atp1a1a.1/sorbs2a/ttn.2/hspd1/lmna/crip1/kcnk1a/tmem65",10
+"Down","GO:0097435","supramolecular fiber organization","16/186","435/12270",0.000953973131733678,0.0389936517596141,0.0369978395498029,"coro1ca/cnn1b/rhoca/xirp2a/ttn.2/hspd1/ttn.1/plecb/enah/hsp90aa1.1/unc45b/ccdc88b/eppk1/cap2/lmod3/hspb9l",16
+"Down","GO:0046337","phosphatidylethanolamine metabolic process","3/186","14/12270",0.00110309458319816,0.0433911854066275,0.0411702942172975,"napepld/chkb/pcyt2",3
+"Down","GO:0032989","cellular component morphogenesis","16/186","442/12270",0.00112790543105913,0.0433911854066275,0.0411702942172975,"ntn1b/stat3/kalrnb/plxnb1b/kif5ba/ttn.2/hspd1/ttn.1/myo16/plecb/enah/cad/hsp90aa1.1/unc45b/mfn2/lmod3",16
+"Down","GO:0071805","potassium ion transmembrane transport","6/186","78/12270",0.00116404491490989,0.0435020213914896,0.0412754572835717,"kcnh6a/atp1b1a/atp1a1a.1/kcnk1a/atp1b2a/hcn2b",6
+"Down","GO:0051604","protein maturation","11/186","245/12270",0.00127626300397575,0.0463708891444521,0.0439974877686376,"chchd4b/dnajb4/hspd1/dnajb11/hsp90aa1.1/unc45b/canx/tspan15/hspb6/hspb9l/hspa4a",11
