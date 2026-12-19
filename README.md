@@ -26,3 +26,14 @@ Reproducible Snakemake workflow for processing human RNA-seq data (`hg38`/`GRCh3
 snakemake -n
 snakemake --use-conda --cores 4
 ```
+
+---
+
+## HW4: Downstream RNA-seq Analysis (*Danio rerio* *Tbx5* KO vs WT)
+
+Downstream analysis (featureCounts vs. Kallisto comparison, DESeq2 differential expression, GO BP ORA, and MSigDB Hallmark GSEA) was performed on *Danio rerio* (`GRCz11.113`) *Tbx5* KO vs. WT (`D0`) RNA-seq data.
+
+All HW4 files are located in the `HW4/` directory:
+* `HW4/report.Rmd` and `HW4/report.html` – reproducible R Markdown source and rendered HTML report.
+* `HW4/samples.csv` – sample metadata.
+* `HW4/*.csv` – quantification comparison metrics, DESeq2 results, DEG summaries, and ORA/GSEA tables.
